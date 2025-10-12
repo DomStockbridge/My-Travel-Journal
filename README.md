@@ -1,12 +1,22 @@
-# React + Vite
+# My Travel Journal
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+My Travel Journal is a React-based web application that showcases a collection of travel destinations. Users can explore various locations, view details, and access links to Google Maps for each destination.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Dynamic Content**: Travel destinations are dynamically rendered from a data file.
+- **Expandable Text**: Long descriptions can be expanded or collapsed for better readability.
+- **Responsive Design**: The application is styled to look great on various screen sizes.
+- **Sticky Header**: The header remains visible at the top while scrolling.
 
-## Expanding the ESLint configuration
+## Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- Vite
+- CSS for styling
+
+## Getting Started
+
+1. Clone the repository:
+   ```bash
+   git clone <repository-url>
