@@ -1,0 +1,121 @@
+* {
+    box-sizing: border-box;
+}
+html, body {
+    margin: 0;
+    padding: 0;
+    font-family: "inter", 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 1rem;
+    color: #0e5981;
+}
+h1, h2 {
+    margin-block: 10px;
+    font-weight: 700;
+}
+p {
+    margin: 0;
+    padding: 0; 
+}
+hr {
+    border: 0;
+    height: 2px; 
+    background: linear-gradient(to right, #fedc94, #f5b732);
+    border-radius: 2px; 
+  }
+  
+header {
+    display: flex;
+    padding: 10px;
+    background: linear-gradient(to right, #f8e9c4, #f7d48a);
+    position: sticky;
+    top: 0;
+    align-items: center;
+    z-index: 1;
+    border-bottom: solid 1px #878787;
+    box-shadow: 0 1px 3px 1px #5d5959;
+}
+.header-container {
+    width: 500px;
+    margin-inline: auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 10px
+}
+.header-container > span {
+    font-size: 2rem;
+    font-weight: 300;
+}
+#globe {
+    width: 50px;
+    border-radius: 30px;
+}
+#root {
+    background-image: url(./Images/beach.jpg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+    margin: 0;
+}
+article {
+    display: flex;
+    margin-block: 30px;
+    max-width: 600px;
+    margin-inline: auto;
+    background: linear-gradient(to right, #f9ecd1, #f8d894);
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 1px 5px 1px #5d5959;
+}
+.location-img-container {
+    width: 130px;
+    height: 170px;
+    overflow: hidden;
+    border-radius: 5px;
+    flex-shrink: 0;
+    margin-right: 19px;
+    position: relative;
+    top: 20px;
+    border: solid 1px #878787;
+    box-shadow: 0 0.5px 1.5px 0.5px #5d5959;
+}
+.location-img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.first-line {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+a {
+    text-decoration: underline;
+    color: #0e5981;
+}
+a:hover {
+    cursor: pointer;
+    color: #6498b3;
+}
+button {
+    width: 110px;
+    height: 30px;
+    background: linear-gradient(to right, #fedc94, #f5b732);
+    color: #002133;
+    font-weight: 700;
+    border: 0.5px solid #00314c;
+    border-radius: 10px;
+    box-shadow: 0 0 2px 0 #00314c;
+    margin-left: 300px;
+    margin-top: 10px
+}
+button:hover {
+    cursor: pointer;
+    background: linear-gradient(to right, #f9e6bc, #ffd67f);
+}
+.footer {
+    margin-inline: auto;
+    color: #ffffff;
+}
